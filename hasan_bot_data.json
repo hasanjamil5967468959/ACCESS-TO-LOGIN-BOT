@@ -1,0 +1,47 @@
+{
+  "admins": [
+    7274423729
+  ],
+  "sub_admins": [],
+  "users": {
+    "7274423729": {
+      "name": "𝓗𝓐𝓢𝓐𝓝 𝓒𝓡 ✎﹏﹏ᯤ⁹⁹⁹⁺",
+      "coins": 10,
+      "referrer": null,
+      "referrals": [],
+      "joined_at": 1797763882.507291
+    }
+  },
+  "referrals": {},
+  "referral_codes": {},
+  "support_messages": [],
+  "token_logs": [
+    {
+      "telegram_uid": 7274423729,
+      "token": "4683b057ec54494a53240c5e3cee2f...",
+      "full_token": "4683b057ec54494a53240c5e3cee2fd696d2867863f29568da5cbde6616d7530",
+      "account_name": "Zx—͞Sʜᴜᴠᴏ69모",
+      "ff_uid": "12834218171",
+      "time": 1797764725.6389818
+    }
+  ],
+  "stats": {
+    "total_logins": 1,
+    "total_tokens": 1,
+    "total_referrals": 0
+  },
+  "bot_enabled": true,
+  "maintenance_msg": "🔧 বট এখন মেইনটেন্যান্সে আছে। কিছুক্ষণ পর চেষ্টা করুন।",
+  "welcome_text": "╔══════════════════════════╗\n   👑 <b>HASAN CR</b> 👑\n   <i>Premium Free Fire Bot</i>\n╚══════════════════════════╝\n\n👋 স্বাগতম, <b>{name}</b>!\n\n🔐 <b>Access Token</b> দিয়ে যেকোনো Free Fire ID\nসরাসরি Online + Login করতে পারবেন।\n\n⏳ <b>প্রতিটি লগইন ৪৮ ঘণ্টা অনলাইনে থাকবে!</b>\n⚡ <i>Google • Facebook • Apple • VK • Guest</i>\n👇 নিচের বাটন থেকে শুরু করুন:",
+  "welcome_media": "",
+  "welcome_media_type": "image",
+  "owner_info": "👑 <b>OWNER INFO</b>\n\n👤 Name     : <b>HASAN CR</b>\n📢 Channel  : <a href='https://t.me/XSHADOWX'>X SHADOW X</a>\n💬 Telegram : <a href='https://t.me/rudrohasan5967468959'>@rudrohasan5967468959</a>\n🔥 Tool     : HASAN CR PREMIUM",
+  "buy_requests": [],
+  "sessions": {
+    "7274423729": {
+      "start": 1797764725.6376371,
+      "end": 1797937525.6376371,
+      "active": true
+    }
+  }
+}
