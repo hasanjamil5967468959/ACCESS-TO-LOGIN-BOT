@@ -6,5 +6,6 @@ httpx
 google-play-scraper
 protobuf-decoder
 aiohttp
+psutil
 cfonts
 python-telegram-bot==20.7
